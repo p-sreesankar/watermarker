@@ -27,9 +27,9 @@ def open_file():
                 w,h = image.size
                 x,y = int(w/2), int(h/2)
                 if x > y:
-                        font_size = y
+                        font_size = y/12
                 else:
-                        font_size = x
+                        font_size = x/12
                 try:
                         font = ImageFont.truetype("arial.ttf", int(font_size))
                 except OSError:
